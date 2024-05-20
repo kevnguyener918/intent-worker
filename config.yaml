@@ -1,0 +1,59 @@
+site_name: llm-eval-kit
+site_description: Modular evaluation framework for LLMs
+site_url: https://benmeryem-tech.github.io/llm-eval-kit/
+repo_url: https://github.com/benmeryem-tech/llm-eval-kit
+repo_name: benmeryem-tech/llm-eval-kit
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - content.code.copy
+    - content.code.annotate
+
+nav:
+  - Home: index.md
+  - Quickstart: quickstart.md
+  - Guides:
+      - Critics: guides/critics.md
+      - Refinement: guides/refinement.md
+      - Benchmarks: guides/benchmarks.md
+  - API Reference:
+      - Evaluator: api/evaluator.md
+      - SelfRefiner: api/refinement.md
+      - Scoring: api/scoring.md
+      - Critics: api/critique.md
+
+markdown_extensions:
+  - admonition
+  - codehilite
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - toc:
+      permalink: false
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          options:
+            docstring_style: google
+            show_source: false
+            show_root_heading: true
